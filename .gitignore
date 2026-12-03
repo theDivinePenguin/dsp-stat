@@ -1,4 +1,5 @@
 *.xlsx
+*.html
 *.dsv
 .~lock.*
 __pycache__/
