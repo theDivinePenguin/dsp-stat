@@ -1,0 +1,5 @@
+*.xlsx
+*.dsv
+.~lock.*
+__pycache__/
+.venv/
